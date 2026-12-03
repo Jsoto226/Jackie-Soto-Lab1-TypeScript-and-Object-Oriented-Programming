@@ -1,0 +1,1 @@
+console.log("Inventory tracker is running!");

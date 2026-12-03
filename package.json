@@ -1,0 +1,25 @@
+{
+  "name": "jackie-soto-lab1-typescript-and-object-oriented-programming",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jsoto226/Jackie-Soto-Lab1-TypeScript-and-Object-Oriented-Programming.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Jsoto226/Jackie-Soto-Lab1-TypeScript-and-Object-Oriented-Programming/issues"
+  },
+  "homepage": "https://github.com/Jsoto226/Jackie-Soto-Lab1-TypeScript-and-Object-Oriented-Programming#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
