@@ -1,3 +1,5 @@
+import { DigitalProduct } from "./models/DigitalProducts";
+
 console.log("Inventory tracker is running!");
 import { Product } from "./models/Product";
 
@@ -12,3 +14,8 @@ import { PhysicalProduct } from "./models/PhysicalProducts";
 const shippingKit = new PhysicalProduct("KIT-002", "Tote Bag Kit", 50, 2.5);
 console.log(shippingKit.displayDetails());
 console.log("Shipping weight:", shippingKit.formattedWeight);
+
+const pattern = new DigitalProduct("PDF-001", "Tote Bag PDF Pattern", 12, 8);
+
+console.log("Download size", pattern.formattedFileSize);
+console.log("Digital total:", pattern.getPriceWithTax().toFixed(2));
