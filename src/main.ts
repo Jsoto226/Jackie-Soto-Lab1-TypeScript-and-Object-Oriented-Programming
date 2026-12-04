@@ -33,3 +33,11 @@ for (const product of inventory) {
 }
 
 console.log("PDF sale price:", pattern.applyDiscount(20).toFixed(2));
+
+import { sortByName, sortByPrice } from "./utils/sortProducts";
+
+console.log("First by name:", sortByName(inventory)[0]?.name);
+console.log("First by price", sortByPrice(inventory)[0]?.name);
+
+console.log("4 kits:", shippingKit.getBulkTotal(4).toFixed(2));
+console.log("5 kits:", shippingKit.getBulkTotal(5).toFixed(2));

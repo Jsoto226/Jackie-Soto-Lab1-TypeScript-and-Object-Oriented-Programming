@@ -15,4 +15,8 @@ export class Product {
     getPriceWithTax(): number {
         return this.price;
     }
+
+    get basePrice(): number {
+        return this.price;
+    }
 }
