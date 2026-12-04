@@ -1,3 +1,5 @@
+import { calculateTax } from "./utils/taxCalculator";
+
 import { DigitalProduct } from "./models/DigitalProducts";
 
 console.log("Inventory tracker is running!");
@@ -19,3 +21,6 @@ const pattern = new DigitalProduct("PDF-001", "Tote Bag PDF Pattern", 12, 8);
 
 console.log("Download size", pattern.formattedFileSize);
 console.log("Digital total:", pattern.getPriceWithTax().toFixed(2));
+
+console.log("Kit checkout total:", calculateTax(shippingKit).toFixed(2));
+console.log("PDF checkout total", calculateTax(pattern).toFixed(2));

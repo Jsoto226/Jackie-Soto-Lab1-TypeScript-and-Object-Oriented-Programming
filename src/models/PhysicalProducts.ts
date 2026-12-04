@@ -11,4 +11,7 @@ export class PhysicalProduct extends Product {
     get formattedWeight(): string {
         return `${this.weight} kg`;
     }
+    override getPriceWithTax(): number {
+        return this.price * 1.1;
+    }
 }
