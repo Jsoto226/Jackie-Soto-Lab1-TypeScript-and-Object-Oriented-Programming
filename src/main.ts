@@ -6,3 +6,9 @@ console.log("Product created:", kit.sku, kit.name);
 
 console.log(kit.displayDetails());
 console.log("Price with tax:", kit.getPriceWithTax());
+
+import { PhysicalProduct } from "./models/PhysicalProducts";
+
+const shippingKit = new PhysicalProduct("KIT-002", "Tote Bag Kit", 50, 2.5);
+console.log(shippingKit.displayDetails());
+console.log("Shipping weight:", shippingKit.formattedWeight);
