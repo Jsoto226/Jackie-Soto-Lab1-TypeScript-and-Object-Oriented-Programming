@@ -31,3 +31,5 @@ for (const product of inventory) {
     console.log(product.displayDetails());
     console.log(`Final price: $${calculateTax(product).toFixed(2)}`);
 }
+
+console.log("PDF sale price:", pattern.applyDiscount(20).toFixed(2));
